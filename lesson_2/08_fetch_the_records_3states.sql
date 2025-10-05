@@ -1,0 +1,3 @@
+SELECT*
+FROM address
+WHERE STATE IN ('NY', 'CT', 'AL');

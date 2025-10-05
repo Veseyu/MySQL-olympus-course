@@ -1,0 +1,3 @@
+SELECT*
+FROM address
+WHERE STATE = 'NY';

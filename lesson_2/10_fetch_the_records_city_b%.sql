@@ -1,0 +1,3 @@
+SELECT*
+FROM address
+WHERE CITY LIKE 'B%';

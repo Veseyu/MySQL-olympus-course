@@ -1,0 +1,5 @@
+DELETE
+FROM product
+WHERE PRODUCT_ID = 99999;
+SELECT *
+FROM product;
